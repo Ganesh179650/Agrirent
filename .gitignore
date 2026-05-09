@@ -1,0 +1,14 @@
+node_modules/
+.env
+data/
+*.db
+*.sqlite
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.png
+uploads/*.gif
+!uploads/.gitkeep
+dist/
+build/
+.DS_Store
+*.log
